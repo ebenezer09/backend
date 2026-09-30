@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def read_coverage(path):
     report = json.loads(Path(path).read_text())
     coverage = {}
